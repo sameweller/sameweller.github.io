@@ -11,38 +11,60 @@
     --text:#e8eef7; --muted:#9fb0c9; --accent:#38bdf8; --accent2:#34d399;
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(160deg,var(--bg) 0%,var(--bg2) 60%,#0a1f1a 100%);color:var(--text);line-height:1.6;min-height:100vh}
-  a{color:var(--accent);text-decoration:none}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(160deg,var(--bg) 0%,var(--bg2) 60%,#0a1f1a 100%);color:var(--text);line-height:1.6;min-height:100vh;overflow-x:hidden}
+  a{color:var(--accent);text-decoration:none;overflow-wrap:break-word}
   a:hover{text-decoration:underline}
-  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
-  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
-  .logo{font-weight:700;letter-spacing:.4px}
+  img{max-width:100%}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px;width:100%}
+  header{padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .logo{font-weight:700;letter-spacing:.4px;font-size:17px;white-space:nowrap}
   .logo span{color:var(--accent2)}
-  nav a{margin-left:20px;color:var(--muted);font-size:15px}
+  nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  nav a{color:var(--muted);font-size:15px}
   nav a:hover{color:var(--text);text-decoration:none}
-  .hero{padding:56px 0 40px;display:flex;gap:36px;align-items:center;flex-wrap:wrap}
-  .hero img{width:190px;height:190px;border-radius:50%;border:4px solid var(--line);object-fit:cover}
-  .hero-text{flex:1;min-width:280px}
+  .hero{padding:52px 0 36px;display:flex;gap:36px;align-items:center;flex-wrap:wrap}
+  .hero img{width:190px;height:190px;max-width:70vw;aspect-ratio:1;border-radius:50%;border:4px solid var(--line);object-fit:cover;flex-shrink:0}
+  .hero-text{flex:1 1 300px;min-width:0}
   .tag{display:inline-block;background:rgba(52,211,153,.14);color:var(--accent2);border:1px solid rgba(52,211,153,.4);padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:14px}
-  h1{font-size:44px;line-height:1.15;margin-bottom:8px}
-  h2{font-size:26px;margin:44px 0 16px}
-  .role{font-size:20px;color:var(--accent);font-weight:600;margin-bottom:14px}
+  h1{font-size:clamp(32px,6vw,44px);line-height:1.15;margin-bottom:8px;overflow-wrap:break-word}
+  h2{font-size:clamp(22px,4vw,26px);margin:44px 0 16px}
+  .role{font-size:clamp(17px,3.5vw,20px);color:var(--accent);font-weight:600;margin-bottom:14px}
   .lead{color:var(--muted);font-size:17px;max-width:620px}
   .btns{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
-  .btn{display:inline-block;padding:11px 22px;border-radius:10px;font-weight:600;font-size:15px}
+  .btn{display:inline-block;padding:11px 22px;border-radius:10px;font-weight:600;font-size:15px;text-align:center}
   .btn-primary{background:var(--accent);color:#06202f}
   .btn-primary:hover{background:#5ccbfb;text-decoration:none}
   .btn-ghost{border:1px solid var(--line);color:var(--text)}
   .btn-ghost:hover{border-color:var(--accent);text-decoration:none}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-  .card h3{font-size:18px;margin-bottom:8px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:14px;margin-top:8px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .stat b{display:block;font-size:28px;color:var(--accent)}
+  .stat span{color:var(--muted);font-size:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;min-width:0}
+  .card h3{font-size:18px;margin-bottom:8px;overflow-wrap:break-word}
   .card p{color:var(--muted);font-size:15px}
+  .card .meta{margin-top:12px;font-size:13px;color:var(--accent2);font-weight:600}
   .icon{font-size:26px;margin-bottom:10px}
   .skills{display:flex;flex-wrap:wrap;gap:10px}
   .skill{background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.35);color:#bfe6fb;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:500}
+  ul.clean{list-style:none}
+  ul.clean li{padding:10px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+  ul.clean li:last-child{border-bottom:none}
+  ul.clean b{color:var(--text)}
   footer{margin-top:64px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-  @media(max-width:640px){h1{font-size:34px}.hero{padding-top:32px}.hero img{width:150px;height:150px}}
+  @media(max-width:640px){
+    .wrap{padding:0 16px}
+    header{justify-content:center;text-align:center}
+    nav{justify-content:center}
+    .hero{padding-top:28px;flex-direction:column;text-align:center;gap:22px}
+    .hero img{width:150px;height:150px}
+    .lead{margin:0 auto}
+    .btns{justify-content:center}
+    .btn{flex:1 1 200px}
+    footer{flex-direction:column;text-align:center;align-items:center}
+  }
 </style>
 </head>
 <body>
@@ -52,6 +74,7 @@
     <nav>
       <a href="#focus">Focus</a>
       <a href="#work">Work</a>
+      <a href="#tools">Tools</a>
       <a href="#collaborate">Collaborate</a>
       <a href="https://github.com/sameweller">GitHub</a>
     </nav>
@@ -71,6 +94,13 @@
     </div>
   </section>
 
+  <div class="stats">
+    <div class="stat"><b>7</b><span>Public repositories</span></div>
+    <div class="stat"><b>2</b><span>Security tools</span></div>
+    <div class="stat"><b>2</b><span>Hardening checklists</span></div>
+    <div class="stat"><b>US</b><span>Time zone collaboration</span></div>
+  </div>
+
   <h2 id="focus">Focus areas</h2>
   <div class="grid">
     <div class="card"><div class="icon">&#128274;</div><h3>Network Security</h3><p>Traffic analysis, firewall rules and secure network configuration that holds up in the real world.</p></div>
@@ -89,18 +119,53 @@
     <span class="skill">Cloudflare</span>
     <span class="skill">Python</span>
     <span class="skill">Bash</span>
+    <span class="skill">GitHub API</span>
+    <span class="skill">Incident Recovery</span>
   </div>
 
   <h2 id="work">Featured work</h2>
   <div class="grid">
     <div class="card">
       <h3><a href="https://github.com/sameweller/linux-hardening-checklist">linux-hardening-checklist</a></h3>
-      <p>A practical, step by step checklist for securing a fresh Linux server before it goes into production.</p>
+      <p>A practical, step by step checklist for securing a fresh Linux server before it goes into production, with verification commands to confirm every setting.</p>
+      <div class="meta">Checklist · Linux · Sysadmin</div>
     </div>
     <div class="card">
       <h3><a href="https://github.com/sameweller/wordpress-security-checklist">wordpress-security-checklist</a></h3>
       <p>The checks I run to keep a WordPress site safe, from first install to monthly maintenance and incident recovery.</p>
+      <div class="meta">Checklist · WordPress · Hardening</div>
     </div>
+  </div>
+
+  <h2 id="tools">Tools I built</h2>
+  <div class="grid">
+    <div class="card">
+      <h3><a href="https://github.com/sameweller/security-headers-checker">security-headers-checker</a></h3>
+      <p>A Python tool that checks which recommended security headers a website sends, and explains what each missing header does.</p>
+      <div class="meta">Python · Web Security · MIT</div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/sameweller/github-repo-audit">github-repo-audit</a></h3>
+      <p>Audits a GitHub account's public repositories using the GitHub API, flagging missing descriptions, topics, licenses and stale projects.</p>
+      <div class="meta">Python · GitHub API · MIT</div>
+    </div>
+  </div>
+
+  <h2>How I work</h2>
+  <div class="card">
+    <ul class="clean">
+      <li><b>Find it.</b> Audit the configuration first, guesswork comes last.</li>
+      <li><b>Fix it.</b> Small, tested changes with least privilege by default.</li>
+      <li><b>Verify it.</b> Every fix gets a command or check that proves it worked.</li>
+      <li><b>Write it down.</b> Clear documentation so the next person can repeat it.</li>
+    </ul>
+  </div>
+
+  <h2>Open source</h2>
+  <div class="grid">
+    <div class="card"><h3>GitHub Developer Program</h3><p>Registered member, building tools on the GitHub API.</p></div>
+    <div class="card"><h3>Achievements</h3><p>Quickdraw and Pull Shark on GitHub, earned through merged pull requests.</p></div>
+    <div class="card"><h3>Following the field</h3><p>Tracking OWASP guidance and the tools defenders actually use, from fail2ban to Lynis.</p></div>
   </div>
 
   <h2 id="collaborate">Collaborate</h2>
@@ -108,6 +173,7 @@
     <p>I work in English and collaborate with remote teams across US time zones. I am open to open source collaboration on security tooling, hardening guides and infrastructure projects. The best way to reach me is through GitHub.</p>
     <div class="btns">
       <a class="btn btn-primary" href="https://github.com/sameweller">github.com/sameweller</a>
+      <a class="btn btn-ghost" href="https://github.com/sameweller?tab=repositories">All repositories</a>
     </div>
   </div>
 
