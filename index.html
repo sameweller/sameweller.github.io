@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ethan Sameweller - Cybersecurity Engineer</title>
+<meta name="description" content="Ethan Sameweller, Cybersecurity Engineer. Network security, Linux hardening, web security and open source security tools.">
+<style>
+  :root{
+    --bg:#0b1220; --bg2:#0f1a2e; --card:#13203a; --line:#22365c;
+    --text:#e8eef7; --muted:#9fb0c9; --accent:#38bdf8; --accent2:#34d399;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(160deg,var(--bg) 0%,var(--bg2) 60%,#0a1f1a 100%);color:var(--text);line-height:1.6;min-height:100vh}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-weight:700;letter-spacing:.4px}
+  .logo span{color:var(--accent2)}
+  nav a{margin-left:20px;color:var(--muted);font-size:15px}
+  nav a:hover{color:var(--text);text-decoration:none}
+  .hero{padding:56px 0 40px;display:flex;gap:36px;align-items:center;flex-wrap:wrap}
+  .hero img{width:190px;height:190px;border-radius:50%;border:4px solid var(--line);object-fit:cover}
+  .hero-text{flex:1;min-width:280px}
+  .tag{display:inline-block;background:rgba(52,211,153,.14);color:var(--accent2);border:1px solid rgba(52,211,153,.4);padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:14px}
+  h1{font-size:44px;line-height:1.15;margin-bottom:8px}
+  h2{font-size:26px;margin:44px 0 16px}
+  .role{font-size:20px;color:var(--accent);font-weight:600;margin-bottom:14px}
+  .lead{color:var(--muted);font-size:17px;max-width:620px}
+  .btns{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 22px;border-radius:10px;font-weight:600;font-size:15px}
+  .btn-primary{background:var(--accent);color:#06202f}
+  .btn-primary:hover{background:#5ccbfb;text-decoration:none}
+  .btn-ghost{border:1px solid var(--line);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--accent);text-decoration:none}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card h3{font-size:18px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  .icon{font-size:26px;margin-bottom:10px}
+  .skills{display:flex;flex-wrap:wrap;gap:10px}
+  .skill{background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.35);color:#bfe6fb;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:500}
+  footer{margin-top:64px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  @media(max-width:640px){h1{font-size:34px}.hero{padding-top:32px}.hero img{width:150px;height:150px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">ethan<span>.sameweller</span></div>
+    <nav>
+      <a href="#focus">Focus</a>
+      <a href="#work">Work</a>
+      <a href="#collaborate">Collaborate</a>
+      <a href="https://github.com/sameweller">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="https://github.com/sameweller.png" alt="Ethan Sameweller">
+    <div class="hero-text">
+      <span class="tag">Open to collaboration</span>
+      <h1>Ethan Sameweller</h1>
+      <div class="role">Cybersecurity Engineer</div>
+      <p class="lead">I build and contribute to open source tools for network security, Linux hardening and web security. Practical security, clearly documented: find the weak configuration, fix it, and write it down so the next person can too.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://github.com/sameweller">View GitHub profile</a>
+        <a class="btn btn-ghost" href="#work">Featured work</a>
+      </div>
+    </div>
+  </section>
+
+  <h2 id="focus">Focus areas</h2>
+  <div class="grid">
+    <div class="card"><div class="icon">&#128274;</div><h3>Network Security</h3><p>Traffic analysis, firewall rules and secure network configuration that holds up in the real world.</p></div>
+    <div class="card"><div class="icon">&#128039;</div><h3>Linux Hardening</h3><p>Secure server setup from first boot: SSH, users, updates, logging and least privilege by default.</p></div>
+    <div class="card"><div class="icon">&#127760;</div><h3>Web Security</h3><p>Web application and WordPress security, DNS, SSL and Cloudflare settings done right.</p></div>
+    <div class="card"><div class="icon">&#129302;</div><h3>Security Automation</h3><p>Small, useful tools and checks in Python and Bash that catch problems before attackers do.</p></div>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="skills">
+    <span class="skill">Network Security</span>
+    <span class="skill">Linux Hardening</span>
+    <span class="skill">Web Security</span>
+    <span class="skill">WordPress Security</span>
+    <span class="skill">DNS and SSL</span>
+    <span class="skill">Cloudflare</span>
+    <span class="skill">Python</span>
+    <span class="skill">Bash</span>
+  </div>
+
+  <h2 id="work">Featured work</h2>
+  <div class="grid">
+    <div class="card">
+      <h3><a href="https://github.com/sameweller/linux-hardening-checklist">linux-hardening-checklist</a></h3>
+      <p>A practical, step by step checklist for securing a fresh Linux server before it goes into production.</p>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/sameweller/wordpress-security-checklist">wordpress-security-checklist</a></h3>
+      <p>The checks I run to keep a WordPress site safe, from first install to monthly maintenance and incident recovery.</p>
+    </div>
+  </div>
+
+  <h2 id="collaborate">Collaborate</h2>
+  <div class="card">
+    <p>I work in English and collaborate with remote teams across US time zones. I am open to open source collaboration on security tooling, hardening guides and infrastructure projects. The best way to reach me is through GitHub.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="https://github.com/sameweller">github.com/sameweller</a>
+    </div>
+  </div>
+
+  <footer>
+    <div>Ethan Sameweller - Cybersecurity Engineer</div>
+    <div>Built with GitHub Pages</div>
+  </footer>
+</div>
+</body>
+</html>
